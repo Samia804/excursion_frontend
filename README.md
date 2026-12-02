@@ -1,4 +1,26 @@
-# Getting Started with Create React App
+# Excursions Frontend
+
+This repository contains the React user interface for **Excursions**, an undergraduate group project. The frontend is written in JavaScript and was set up with Create React App.
+
+[Team project](https://github.com/hayeder/Excursions) · [Python backend](https://github.com/Samia804/excursion_backend)
+
+## Run locally
+
+With Node.js and npm installed, run these commands from the project directory:
+
+```bash
+npm install
+npm start
+```
+
+Open `http://localhost:3000` in your browser. The development server reloads the page when you edit the source files.
+
+## Test and build
+
+| Command | Purpose |
+|---|---|
+| `npm test` | Start the test runner in interactive watch mode. |
+| `npm run build` | Create a production build in the `build/` directory. |# Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
